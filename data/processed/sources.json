@@ -1,0 +1,74 @@
+[
+  {
+    "id": "src_hcp_rgph2024",
+    "title": "HCP — Population légale selon les résultats du RGPH 2024",
+    "organization": "Haut-Commissariat au Plan du Maroc",
+    "url": "https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html",
+    "downloadUrl": "https://www.hcp.ma/file/242341/",
+    "file": "hcp_rgph2024_population_legale.xlsx",
+    "reference": "Décret n° 2.24.1009 ; fichier Excel « Population légale » ; lignes 8-46",
+    "scope": "régional et national",
+    "license": "Données publiques officielles du HCP",
+    "note": "Recensement au 1er septembre 2024. Population légale : 36 828 330 habitants ; 9 275 038 ménages."
+  },
+  {
+    "id": "src_hcp_comptes_regionaux_2024",
+    "title": "HCP — Comptes régionaux 2024",
+    "organization": "Haut-Commissariat au Plan du Maroc",
+    "url": "https://www.hcp.ma/file/248487/",
+    "downloadUrl": "https://www.hcp.ma/file/248487/",
+    "file": "hcp_comptes_regionaux_2024.pdf",
+    "reference": "Annexe 1, tableaux 1, 2, 5 et 6 (pages PDF 12 à 14)",
+    "scope": "régional et national",
+    "license": "Données publiques officielles du HCP",
+    "note": "Les résultats 2024 sont publiés comme « données semi-définitives » par le HCP. Les enclaves territoriales ne sont pas rattachées à une région : les sommes régionales peuvent différer légèrement du total national."
+  },
+  {
+    "id": "src_hcp_maroc_en_chiffres_2025",
+    "title": "HCP — Le Maroc en chiffres 2025",
+    "organization": "Haut-Commissariat au Plan du Maroc (données ministérielles)",
+    "url": "https://hcp.ma/file/246113",
+    "downloadUrl": "https://hcp.ma/file/246113",
+    "file": "hcp_maroc_en_chiffres_2025.pdf",
+    "reference": "Tableaux « Débarquements… » p. 59-60, « Production de l'eau potable… » p. 69-70, « Capacité en lit… » p. 100, « Nuitées touristiques… » p. 101",
+    "scope": "régional et national",
+    "license": "Données publiques officielles du HCP",
+    "note": "Agrège des données produites par le Ministère du Tourisme, le Ministère de l'Agriculture et de la Pêche maritime et l'ONEE. Les astérisques (*) et (R) sont ceux de la publication source."
+  },
+  {
+    "id": "src_hcp_indicateurs_sociaux_2026",
+    "title": "HCP — Les indicateurs sociaux du Maroc, édition 2026",
+    "organization": "Haut-Commissariat au Plan du Maroc (et Ministère de la Santé)",
+    "url": "https://hcp.ma/file/248623",
+    "downloadUrl": "https://hcp.ma/file/248623",
+    "file": "hcp_indicateurs_sociaux_2026.pdf",
+    "reference": "Tableaux 1.5 (p. 28), 1.16 (p. 33), 1.18.a (p. 35), 2.29 (p. 98), 4.9 (p. 176), 4.37 (p. 194) ; figure 8 (p. 113)",
+    "scope": "régional et national",
+    "license": "Données publiques officielles du HCP",
+    "note": "Synthèse officielle du RGPH 2024, de l'Enquête nationale sur l'emploi (ENE), de l'ENPS 2018 et des registres du Ministère de la Santé."
+  },
+  {
+    "id": "src_hcp_geojson_rgph2024",
+    "title": "HCP — Limites administratives des 12 régions (RGPH 2024)",
+    "organization": "Haut-Commissariat au Plan du Maroc",
+    "url": "https://tilesbis.rgphapps.ma/data/n2024r.json",
+    "downloadUrl": "https://github.com/i-emek/Morocco-Geospatial-Visualisations/blob/main/data/rgph-2024/regions.geojson",
+    "file": "hcp_rgph2024_regions.geojson",
+    "reference": "Géométries vectorielles officielles RGPH 2024 redistribuées au format GeoJSON par i-emek/Morocco-Geospatial-Visualisations",
+    "scope": "régional",
+    "license": "Données géographiques publiques HCP",
+    "note": "Utilisé uniquement pour le dessin de la carte ; aucune statistique n'est extraite de ce fichier."
+  },
+  {
+    "id": "src_worldbank_wdi",
+    "title": "Banque mondiale — World Development Indicators (API officielle)",
+    "organization": "The World Bank",
+    "url": "https://api.worldbank.org/v2/country/MAR/indicator/",
+    "downloadUrl": "https://api.worldbank.org/v2/country/MAR/indicator/",
+    "file": "worldbank/*.json",
+    "reference": "API v2, pays MAR, série temporelle 2000-2026, indicateur précisé sur chaque fiche",
+    "scope": "national",
+    "license": "CC BY 4.0 (Banque mondiale)",
+    "note": "Séries nationales uniquement. Aucune désagrégation régionale n'est réalisée. Certaines séries (chômage, participation) sont des estimations modélisées de l'OIT et ne sont pas comparables telles quelles aux taux régionaux du HCP."
+  }
+]

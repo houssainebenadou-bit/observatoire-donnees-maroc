@@ -1,0 +1,96 @@
+{
+  "code": "EG.ELC.RNEW.ZS",
+  "indicatorName": "Renewable electricity output (% of total electricity output)",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/EG.ELC.RNEW.ZS?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2021,
+      "value": 19.319165433143
+    },
+    {
+      "year": 2020,
+      "value": 18.6856151388057
+    },
+    {
+      "year": 2019,
+      "value": 19.2490996398559
+    },
+    {
+      "year": 2018,
+      "value": 19.1881019513693
+    },
+    {
+      "year": 2017,
+      "value": 15.3642553704317
+    },
+    {
+      "year": 2016,
+      "value": 15.9136616782303
+    },
+    {
+      "year": 2015,
+      "value": 15.5367932083934
+    },
+    {
+      "year": 2014,
+      "value": 13.7481962973047
+    },
+    {
+      "year": 2013,
+      "value": 15.6662417675802
+    },
+    {
+      "year": 2012,
+      "value": 9.47957191409357
+    },
+    {
+      "year": 2011,
+      "value": 11.3329126405048
+    },
+    {
+      "year": 2010,
+      "value": 18.2040282058861
+    },
+    {
+      "year": 2009,
+      "value": 15.4795208477309
+    },
+    {
+      "year": 2008,
+      "value": 7.95091004134391
+    },
+    {
+      "year": 2007,
+      "value": 7.9200294912755
+    },
+    {
+      "year": 2006,
+      "value": 8.68708245964793
+    },
+    {
+      "year": 2005,
+      "value": 8.22378045704485
+    },
+    {
+      "year": 2004,
+      "value": 10.247509057971
+    },
+    {
+      "year": 2003,
+      "value": 9.9769574134395
+    },
+    {
+      "year": 2002,
+      "value": 6.86012471283229
+    },
+    {
+      "year": 2001,
+      "value": 7.15605476538615
+    },
+    {
+      "year": 2000,
+      "value": 6.08442820492887
+    }
+  ]
+}

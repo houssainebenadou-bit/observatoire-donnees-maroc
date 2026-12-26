@@ -1,0 +1,112 @@
+{
+  "code": "SL.TLF.CACT.FM.ZS",
+  "indicatorName": "Ratio of female to male labor force participation rate (%) (modeled ILO estimate)",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/SL.TLF.CACT.FM.ZS?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2025,
+      "value": 28.9395965265431
+    },
+    {
+      "year": 2024,
+      "value": 29.0331083158835
+    },
+    {
+      "year": 2023,
+      "value": 28.6657340211594
+    },
+    {
+      "year": 2022,
+      "value": 28.4481631585828
+    },
+    {
+      "year": 2021,
+      "value": 29.6871638194415
+    },
+    {
+      "year": 2020,
+      "value": 30.3374246623554
+    },
+    {
+      "year": 2019,
+      "value": 31.3742548275764
+    },
+    {
+      "year": 2018,
+      "value": 32.1020101663586
+    },
+    {
+      "year": 2017,
+      "value": 32.8249967101896
+    },
+    {
+      "year": 2016,
+      "value": 33.3988635059121
+    },
+    {
+      "year": 2015,
+      "value": 34.569758201839
+    },
+    {
+      "year": 2014,
+      "value": 34.7663210472409
+    },
+    {
+      "year": 2013,
+      "value": 34.3926534019758
+    },
+    {
+      "year": 2012,
+      "value": 33.6134685710343
+    },
+    {
+      "year": 2011,
+      "value": 34.2935940145268
+    },
+    {
+      "year": 2010,
+      "value": 34.6358262378654
+    },
+    {
+      "year": 2009,
+      "value": 34.8140981712151
+    },
+    {
+      "year": 2008,
+      "value": 34.9981354216611
+    },
+    {
+      "year": 2007,
+      "value": 34.5106930246742
+    },
+    {
+      "year": 2006,
+      "value": 34.0319940869014
+    },
+    {
+      "year": 2005,
+      "value": 33.5580170023782
+    },
+    {
+      "year": 2004,
+      "value": 33.0908615163211
+    },
+    {
+      "year": 2003,
+      "value": 32.6292609194204
+    },
+    {
+      "year": 2002,
+      "value": 32.1742403592799
+    },
+    {
+      "year": 2001,
+      "value": 32.6746447848098
+    },
+    {
+      "year": 2000,
+      "value": 31.8938831896441
+    }
+  ]
+}

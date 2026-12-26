@@ -1,0 +1,100 @@
+{
+  "code": "ER.H2O.FWTL.K3",
+  "indicatorName": "Annual freshwater withdrawals, total (billion cubic meters)",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/ER.H2O.FWTL.K3?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2022,
+      "value": 10.573
+    },
+    {
+      "year": 2021,
+      "value": 10.573
+    },
+    {
+      "year": 2020,
+      "value": 10.573
+    },
+    {
+      "year": 2019,
+      "value": 10.573
+    },
+    {
+      "year": 2018,
+      "value": 10.573
+    },
+    {
+      "year": 2017,
+      "value": 10.573
+    },
+    {
+      "year": 2016,
+      "value": 10.573
+    },
+    {
+      "year": 2015,
+      "value": 10.573
+    },
+    {
+      "year": 2014,
+      "value": 10.573
+    },
+    {
+      "year": 2013,
+      "value": 10.573
+    },
+    {
+      "year": 2012,
+      "value": 10.573
+    },
+    {
+      "year": 2011,
+      "value": 10.573
+    },
+    {
+      "year": 2010,
+      "value": 10.573
+    },
+    {
+      "year": 2009,
+      "value": 11.103
+    },
+    {
+      "year": 2008,
+      "value": 11.633
+    },
+    {
+      "year": 2007,
+      "value": 12.163
+    },
+    {
+      "year": 2006,
+      "value": 12.693
+    },
+    {
+      "year": 2005,
+      "value": 13.223
+    },
+    {
+      "year": 2004,
+      "value": 13.753
+    },
+    {
+      "year": 2003,
+      "value": 14.283
+    },
+    {
+      "year": 2002,
+      "value": 14.813
+    },
+    {
+      "year": 2001,
+      "value": 13.7065
+    },
+    {
+      "year": 2000,
+      "value": 12.6
+    }
+  ]
+}

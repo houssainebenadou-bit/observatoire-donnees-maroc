@@ -1,0 +1,32 @@
+{
+  "code": "SE.ADT.LITR.ZS",
+  "indicatorName": "Literacy rate, adult total (% of people ages 15 and above)",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/SE.ADT.LITR.ZS?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2014,
+      "value": 64.2600021362305
+    },
+    {
+      "year": 2012,
+      "value": 69.1600036621094
+    },
+    {
+      "year": 2011,
+      "value": 67.0800018310547
+    },
+    {
+      "year": 2009,
+      "value": 56.0800018310547
+    },
+    {
+      "year": 2008,
+      "value": 55.1500015258789
+    },
+    {
+      "year": 2004,
+      "value": 52.310001373291
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-12-26T16:30:19.066719+00:00",
+  "observationCount": 924,
+  "indicatorCount": 58,
+  "regionCount": 12,
+  "sourceCount": 6,
+  "method": "Collecte depuis fichiers officiels vérifiés par somme de contrôle + API Banque mondiale. Aucune valeur manquante n'est estimée ni complétée."
+}

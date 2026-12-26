@@ -1,0 +1,112 @@
+{
+  "code": "SP.POP.TOTL",
+  "indicatorName": "Population, total",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/SP.POP.TOTL?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2025,
+      "value": 38430770
+    },
+    {
+      "year": 2024,
+      "value": 38081173
+    },
+    {
+      "year": 2023,
+      "value": 37712505
+    },
+    {
+      "year": 2022,
+      "value": 37329064
+    },
+    {
+      "year": 2021,
+      "value": 36954442
+    },
+    {
+      "year": 2020,
+      "value": 36584208
+    },
+    {
+      "year": 2019,
+      "value": 36210898
+    },
+    {
+      "year": 2018,
+      "value": 35839760
+    },
+    {
+      "year": 2017,
+      "value": 35446392
+    },
+    {
+      "year": 2016,
+      "value": 35023457
+    },
+    {
+      "year": 2015,
+      "value": 34607588
+    },
+    {
+      "year": 2014,
+      "value": 34204780
+    },
+    {
+      "year": 2013,
+      "value": 33787571
+    },
+    {
+      "year": 2012,
+      "value": 33355241
+    },
+    {
+      "year": 2011,
+      "value": 32912588
+    },
+    {
+      "year": 2010,
+      "value": 32467016
+    },
+    {
+      "year": 2009,
+      "value": 32030778
+    },
+    {
+      "year": 2008,
+      "value": 31606767
+    },
+    {
+      "year": 2007,
+      "value": 31186468
+    },
+    {
+      "year": 2006,
+      "value": 30771178
+    },
+    {
+      "year": 2005,
+      "value": 30358144
+    },
+    {
+      "year": 2004,
+      "value": 29953018
+    },
+    {
+      "year": 2003,
+      "value": 29571415
+    },
+    {
+      "year": 2002,
+      "value": 29198142
+    },
+    {
+      "year": 2001,
+      "value": 28814643
+    },
+    {
+      "year": 2000,
+      "value": 28423435
+    }
+  ]
+}

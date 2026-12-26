@@ -1,0 +1,108 @@
+{
+  "code": "SH.DYN.MORT",
+  "indicatorName": "Mortality rate, under-5 (per 1,000 live births)",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/SH.DYN.MORT?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2024,
+      "value": 15.7
+    },
+    {
+      "year": 2023,
+      "value": 16.3
+    },
+    {
+      "year": 2022,
+      "value": 17
+    },
+    {
+      "year": 2021,
+      "value": 17.6
+    },
+    {
+      "year": 2020,
+      "value": 18.3
+    },
+    {
+      "year": 2019,
+      "value": 19.1
+    },
+    {
+      "year": 2018,
+      "value": 19.9
+    },
+    {
+      "year": 2017,
+      "value": 20.8
+    },
+    {
+      "year": 2016,
+      "value": 21.9
+    },
+    {
+      "year": 2015,
+      "value": 23.1
+    },
+    {
+      "year": 2014,
+      "value": 24.5
+    },
+    {
+      "year": 2013,
+      "value": 26
+    },
+    {
+      "year": 2012,
+      "value": 27.5
+    },
+    {
+      "year": 2011,
+      "value": 29.2
+    },
+    {
+      "year": 2010,
+      "value": 30.9
+    },
+    {
+      "year": 2009,
+      "value": 32.8
+    },
+    {
+      "year": 2008,
+      "value": 34.8
+    },
+    {
+      "year": 2007,
+      "value": 36.9
+    },
+    {
+      "year": 2006,
+      "value": 39.2
+    },
+    {
+      "year": 2005,
+      "value": 41.4
+    },
+    {
+      "year": 2004,
+      "value": 43.6
+    },
+    {
+      "year": 2003,
+      "value": 45.8
+    },
+    {
+      "year": 2002,
+      "value": 48
+    },
+    {
+      "year": 2001,
+      "value": 50.2
+    },
+    {
+      "year": 2000,
+      "value": 52.4
+    }
+  ]
+}

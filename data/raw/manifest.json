@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-26T16:30:19.066719+00:00",
+  "files": {
+    "hcp_rgph2024_population_legale.xlsx": {
+      "url": "https://www.hcp.ma/file/242341/",
+      "publisher": "Haut-Commissariat au Plan",
+      "description": "Population légale du Royaume du Maroc selon les résultats du RGPH 2024 (fichier Excel officiel)",
+      "date": "2024-11-07",
+      "sha256": "7e9d3d402cc2fd0d9c4fc941c4f23c6a5e5ddcbefbba80b7540267f8e2728dca",
+      "bytes": 166693
+    },
+    "hcp_comptes_regionaux_2024.pdf": {
+      "url": "https://www.hcp.ma/file/248487/",
+      "publisher": "Haut-Commissariat au Plan",
+      "description": "Comptes régionaux 2024 (données semi-définitives)",
+      "date": "2025",
+      "sha256": "5bcddd08418c697cf1e8ed3d1cc3cbd6f8311246532fea27370ee70cad5ac996",
+      "bytes": 2241847
+    },
+    "hcp_maroc_en_chiffres_2025.pdf": {
+      "url": "https://hcp.ma/file/246113",
+      "publisher": "Haut-Commissariat au Plan",
+      "description": "Le Maroc en chiffres 2025 (annuaire statistique, données 2022-2024)",
+      "date": "2025",
+      "sha256": "ec7884a71c5e8f14b38cca2723946b07a7f289df0a5044fb41618cc86120a191",
+      "bytes": 15782641
+    },
+    "hcp_indicateurs_sociaux_2026.pdf": {
+      "url": "https://hcp.ma/file/248623",
+      "publisher": "Haut-Commissariat au Plan",
+      "description": "Les indicateurs sociaux du Maroc, édition 2026 (données RGPH 2024, ENE, ENPS, Ministère de la Santé)",
+      "date": "2026",
+      "sha256": "5274142b6336d35064f34ff4316dcd939d7dabe9c64d55ec01b843b76175f10e",
+      "bytes": 8460269
+    },
+    "hcp_rgph2024_regions.geojson": {
+      "url": "https://raw.githubusercontent.com/i-emek/Morocco-Geospatial-Visualisations/main/data/rgph-2024/regions.geojson",
+      "publisher": "Haut-Commissariat au Plan / i-emek (redistribution)",
+      "description": "Limites des 12 régions issues des tuiles officielles du RGPH 2024 (tilesbis.rgphapps.ma/data/n2024r.json)",
+      "date": "2024",
+      "sha256": "4221d9338b1799b0494ed77ecb64a77d3c8af1fef2d37df063c0fab411314eb1",
+      "bytes": 711673
+    }
+  },
+  "worldBankLastUpdated": {
+    "SP.POP.TOTL": "2026-12-16",
+    "SP.URB.TOTL.IN.ZS": "2026-12-16",
+    "SP.DYN.TFRT.IN": "2026-12-16",
+    "SP.DYN.LE00.IN": "2026-12-16",
+    "SH.DYN.MORT": "2026-12-16",
+    "SH.MED.PHYS.ZS": "2026-12-16",
+    "SL.UEM.TOTL.ZS": "2026-12-16",
+    "SL.TLF.CACT.FM.ZS": "2026-12-16",
+    "SE.ADT.LITR.ZS": "2026-12-16",
+    "SE.SCH.LIFE": "2024-06-25",
+    "NY.GDP.PCAP.CD": "2026-12-16",
+    "NY.GDP.MKTP.KD.ZG": "2026-12-16",
+    "EG.USE.PCAP.KG.OE": "2026-12-16",
+    "EG.ELC.RNEW.ZS": "2026-12-16",
+    "EG.ELC.ACCS.ZS": "2026-12-16",
+    "EN.ATM.PM25.MC.M3": "2026-12-16",
+    "ER.H2O.FWTL.K3": "2026-12-16",
+    "NV.AGR.TOTL.ZS": "2026-12-16",
+    "AG.LND.ARBL.HA.PC": "2026-12-16",
+    "ST.INT.ARVL": "2026-12-16"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "code": "SE.SCH.LIFE",
+  "indicatorName": "School life expectancy, primary to tertiary, both sexes (years)",
+  "lastUpdated": "2024-06-25",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/SE.SCH.LIFE?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2019,
+      "value": 13.95808
+    },
+    {
+      "year": 2018,
+      "value": 13.72117
+    },
+    {
+      "year": 2017,
+      "value": 13.50344
+    },
+    {
+      "year": 2012,
+      "value": 11.78447
+    },
+    {
+      "year": 2011,
+      "value": 11.43887
+    },
+    {
+      "year": 2010,
+      "value": 11.0881
+    },
+    {
+      "year": 2009,
+      "value": 10.73604
+    },
+    {
+      "year": 2008,
+      "value": 10.54251
+    },
+    {
+      "year": 2007,
+      "value": 10.37484
+    },
+    {
+      "year": 2006,
+      "value": 10.10542
+    },
+    {
+      "year": 2005,
+      "value": 10.08787
+    },
+    {
+      "year": 2004,
+      "value": 9.92038
+    },
+    {
+      "year": 2003,
+      "value": 9.67756
+    },
+    {
+      "year": 2002,
+      "value": 9.33662
+    },
+    {
+      "year": 2001,
+      "value": 8.90028
+    },
+    {
+      "year": 2000,
+      "value": 8.5552
+    }
+  ]
+}

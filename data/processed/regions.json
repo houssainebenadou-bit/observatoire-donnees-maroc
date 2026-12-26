@@ -1,0 +1,74 @@
+[
+  {
+    "id": "MA-01",
+    "code": 1,
+    "name": "Tanger-Tétouan-Al Hoceima",
+    "shortName": "Tanger-Tétouan-Al Hoceima"
+  },
+  {
+    "id": "MA-02",
+    "code": 2,
+    "name": "L'Oriental",
+    "shortName": "Oriental"
+  },
+  {
+    "id": "MA-03",
+    "code": 3,
+    "name": "Fès-Meknès",
+    "shortName": "Fès-Meknès"
+  },
+  {
+    "id": "MA-04",
+    "code": 4,
+    "name": "Rabat-Salé-Kénitra",
+    "shortName": "Rabat-Salé-Kénitra"
+  },
+  {
+    "id": "MA-05",
+    "code": 5,
+    "name": "Béni Mellal-Khénifra",
+    "shortName": "Béni Mellal-Khénifra"
+  },
+  {
+    "id": "MA-06",
+    "code": 6,
+    "name": "Casablanca-Settat",
+    "shortName": "Casablanca-Settat"
+  },
+  {
+    "id": "MA-07",
+    "code": 7,
+    "name": "Marrakech-Safi",
+    "shortName": "Marrakech-Safi"
+  },
+  {
+    "id": "MA-08",
+    "code": 8,
+    "name": "Drâa-Tafilalet",
+    "shortName": "Drâa-Tafilalet"
+  },
+  {
+    "id": "MA-09",
+    "code": 9,
+    "name": "Souss-Massa",
+    "shortName": "Souss-Massa"
+  },
+  {
+    "id": "MA-10",
+    "code": 10,
+    "name": "Guelmim-Oued Noun",
+    "shortName": "Guelmim-Oued Noun"
+  },
+  {
+    "id": "MA-11",
+    "code": 11,
+    "name": "Laâyoune-Sakia El Hamra",
+    "shortName": "Laâyoune-Sakia El Hamra"
+  },
+  {
+    "id": "MA-12",
+    "code": 12,
+    "name": "Dakhla-Oued Ed-Dahab",
+    "shortName": "Dakhla-Oued Ed-Dahab"
+  }
+]

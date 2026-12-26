@@ -1,0 +1,92 @@
+{
+  "code": "ST.INT.ARVL",
+  "indicatorName": "International tourism, number of arrivals",
+  "lastUpdated": "2026-12-16",
+  "apiUrl": "https://api.worldbank.org/v2/country/MAR/indicator/ST.INT.ARVL?format=json&per_page=200&date=2000:2026",
+  "series": [
+    {
+      "year": 2020,
+      "value": 2802000
+    },
+    {
+      "year": 2019,
+      "value": 13109000
+    },
+    {
+      "year": 2018,
+      "value": 12489000
+    },
+    {
+      "year": 2017,
+      "value": 11540000
+    },
+    {
+      "year": 2016,
+      "value": 10677000
+    },
+    {
+      "year": 2015,
+      "value": 10542000
+    },
+    {
+      "year": 2014,
+      "value": 10507000
+    },
+    {
+      "year": 2013,
+      "value": 10349000
+    },
+    {
+      "year": 2012,
+      "value": 9830000
+    },
+    {
+      "year": 2011,
+      "value": 9784000
+    },
+    {
+      "year": 2010,
+      "value": 9752000
+    },
+    {
+      "year": 2009,
+      "value": 8661000
+    },
+    {
+      "year": 2008,
+      "value": 8209000
+    },
+    {
+      "year": 2007,
+      "value": 7701000
+    },
+    {
+      "year": 2006,
+      "value": 6777000
+    },
+    {
+      "year": 2005,
+      "value": 6077000
+    },
+    {
+      "year": 2004,
+      "value": 5732000
+    },
+    {
+      "year": 2003,
+      "value": 5021000
+    },
+    {
+      "year": 2002,
+      "value": 4709000
+    },
+    {
+      "year": 2001,
+      "value": 4596000
+    },
+    {
+      "year": 2000,
+      "value": 4458000
+    }
+  ]
+}

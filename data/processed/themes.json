@@ -1,0 +1,38 @@
+[
+  {
+    "id": "population",
+    "label": "Population"
+  },
+  {
+    "id": "emploi",
+    "label": "Emploi"
+  },
+  {
+    "id": "education",
+    "label": "Éducation"
+  },
+  {
+    "id": "sante",
+    "label": "Santé"
+  },
+  {
+    "id": "climat",
+    "label": "Climat"
+  },
+  {
+    "id": "eau",
+    "label": "Eau"
+  },
+  {
+    "id": "agriculture",
+    "label": "Agriculture & pêche"
+  },
+  {
+    "id": "tourisme",
+    "label": "Tourisme"
+  },
+  {
+    "id": "economie",
+    "label": "Économie"
+  }
+]

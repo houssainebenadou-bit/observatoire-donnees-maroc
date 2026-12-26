@@ -1,0 +1,38 @@
+{
+  "name": "observatoire-donnees-maroc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Observatoire des données du Maroc — tableau de bord interactif sur les 12 régions, fondé sur des sources publiques officielles",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:e2e": "node scripts/e2e_check.mjs",
+    "data:collect": "python scripts/collect_data.py",
+    "data:refresh": "python scripts/collect_data.py --refresh",
+    "data:verify": "python scripts/verify_data.py",
+    "check": "npm run data:verify && npm run test && npm run build"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.2.0",
+    "@types/d3-geo": "^3.1.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^26.0.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^3.0.0"
+  }
+}
