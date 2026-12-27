@@ -1,5 +1,7 @@
 # Observatoire des données du Maroc
 
+**Application en ligne :** https://observatoire-donnees-maroc.vercel.app
+
 Un site web en français, interactif et vérifiable, qui présente des **statistiques publiques réelles** sur le Maroc et ses **12 régions** : population, emploi, éducation, santé, climat, eau, agriculture & pêche, tourisme et économie.
 
 > **Règle éditoriale absolue** : aucune statistique n'est inventée, estimée, interpolée ou complétée. Chaque valeur affiche son **unité**, son **année**, sa **source exacte** et un **lien vers la source officielle**. Lorsqu'une donnée régionale n'existe pas, l'interface affiche clairement **« Donnée non disponible »** sans jamais substituer une valeur nationale.
@@ -34,7 +36,7 @@ Puis ouvrir <http://127.0.0.1:5173/> (détail des commandes : [Installation et l
 
 ## Aperçu visuel
 
-Les captures réelles de chaque vue (Accueil ordinateur et téléphone, Carte des 12 régions, Tableau de bord, Comparaison, Fiche d'indicateur) sont générées localement par la vérification navigateur, dans `docs/captures/` :
+Trois captures réelles sont versionnées ci-dessous. La vérification navigateur génère localement l'ensemble des captures de chaque vue (Accueil ordinateur et téléphone, Carte des 12 régions, Tableau de bord, Comparaison, Fiche d'indicateur) dans `docs/captures/` :
 
 | Vue | Capture |
 | --- | --- |
@@ -51,7 +53,7 @@ npm run check:e2e    # génère les captures et vérifie l'interface dans un vra
 
 ## Sources de données réellement utilisées
 
-Toutes les données proviennent de sources publiques officielles ; les fichiers originaux sont conservés dans `data/raw/` avec URL et empreintes SHA-256 dans `data/raw/manifest.json`.
+Toutes les données proviennent de sources publiques officielles, avec URL et empreintes SHA-256 dans `data/raw/manifest.json`. **État actuel du dépôt :** les trois PDF HCP et le fichier Excel RGPH 2024 ne sont pas encore versionnés dans `data/raw/` (seuls le GeoJSON des régions et le cache Banque mondiale y figurent) ; ils restent téléchargeables depuis les liens officiels du tableau ci-dessous, et `scripts/verify_data.py` signale leur absence tant qu'ils n'ont pas été restaurés localement.
 
 | Source | Contenu exploité | Périmètre |
 | --- | --- | --- |
@@ -176,7 +178,7 @@ Le collecteur échoue volontairement si une somme régionale ne correspond pas a
 Parce que la source officielle ne publie pas cette donnée à ce périmètre. L'observatoire n'invente, n'estime et n'interpole rien : il affiche le manque plutôt qu'un chiffre faux (voir [Limites connues](#limites-connues-et-données-manquantes)).
 
 **Comment vérifier un chiffre affiché ?**
-Chaque valeur porte son unité, son année, sa source exacte et un lien vers la source officielle ; les fichiers originaux sont conservés dans `data/raw/` avec leurs empreintes SHA-256.
+Chaque valeur porte son unité, son année, sa source exacte et un lien vers la source officielle ; les empreintes SHA-256 des fichiers originaux sont dans `data/raw/manifest.json` (voir l'état actuel du dépôt dans « Sources de données réellement utilisées »).
 
 **Faut-il une clé API ou un compte ?**
 Non. Les données sont embarquées en JSON, sans appel API au chargement, sans secret et sans collecte de données personnelles.
