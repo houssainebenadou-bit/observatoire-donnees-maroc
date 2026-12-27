@@ -4,6 +4,17 @@ Un site web en français, interactif et vérifiable, qui présente des **statist
 
 > **Règle éditoriale absolue** : aucune statistique n'est inventée, estimée, interpolée ou complétée. Chaque valeur affiche son **unité**, son **année**, sa **source exacte** et un **lien vers la source officielle**. Lorsqu'une donnée régionale n'existe pas, l'interface affiche clairement **« Donnée non disponible »** sans jamais substituer une valeur nationale.
 
+**En chiffres :** 924 observations · 58 indicateurs · 12 régions · 9 thèmes · 6 sources officielles — chaque valeur sourcée, datée et vérifiable.
+
+**Lancer l'application en local :**
+
+```bash
+npm install
+npm run dev
+```
+
+Puis ouvrir <http://127.0.0.1:5173/> (détail des commandes : [Installation et lancement](#installation-et-lancement)).
+
 ---
 
 ## Fonctionnalités
@@ -23,16 +34,12 @@ Un site web en français, interactif et vérifiable, qui présente des **statist
 
 ## Aperçu visuel
 
-Captures réelles générées par la vérification navigateur (`npm run check:e2e`) dans [`docs/captures/`](docs/captures/) :
+Les captures réelles de chaque vue (Accueil ordinateur et téléphone, Carte des 12 régions, Tableau de bord, Comparaison, Fiche d'indicateur) sont générées localement par la vérification navigateur, dans `docs/captures/` :
 
-| Vue | Capture |
-| --- | --- |
-| Accueil (ordinateur) | ![Accueil](docs/captures/accueil-desktop.png) |
-| Carte des 12 régions | ![Carte](docs/captures/carte-desktop.png) |
-| Tableau de bord | ![Tableau de bord](docs/captures/tableau-de-bord-desktop.png) |
-| Comparaison | ![Comparaison](docs/captures/comparaison-desktop.png) |
-| Fiche d'indicateur | ![Fiche](docs/captures/fiche-indicateur-desktop.png) |
-| Accueil (téléphone) | ![Accueil mobile](docs/captures/accueil-mobile.png) |
+```bash
+npm run dev          # dans un premier terminal
+npm run check:e2e    # génère les captures et vérifie l'interface dans un vrai navigateur
+```
 
 ---
 
@@ -155,15 +162,34 @@ Le collecteur échoue volontairement si une somme régionale ne correspond pas a
 
 ---
 
+---
+
+## Questions fréquentes
+
+**Pourquoi certaines cases affichent-elles « Donnée non disponible » ?**
+Parce que la source officielle ne publie pas cette donnée à ce périmètre. L'observatoire n'invente, n'estime et n'interpole rien : il affiche le manque plutôt qu'un chiffre faux (voir [Limites connues](#limites-connues-et-données-manquantes)).
+
+**Comment vérifier un chiffre affiché ?**
+Chaque valeur porte son unité, son année, sa source exacte et un lien vers la source officielle ; les fichiers originaux sont conservés dans `data/raw/` avec leurs empreintes SHA-256.
+
+**Faut-il une clé API ou un compte ?**
+Non. Les données sont embarquées en JSON, sans appel API au chargement, sans secret et sans collecte de données personnelles.
+
+---
+
 ## Licences
 
 Le **code** de ce projet est distribué sous licence [MIT](LICENSE). Les **données** restent la propriété de leurs producteurs respectifs (HCP, ministères marocains, Banque mondiale, ONEE) et sont utilisées ici comme données publiques avec attribution complète et lien vers chaque source. La redistribution des fichiers originaux conserve leurs mentions de provenance.
 
 ---
 
-## Auteur
+## Auteur et citation
 
-Conçu et développé par **El Houssaine Benadou**, avec l'assistance d'outils d'intelligence artificielle pour l'écriture du code, sous sa direction (choix des sources, règles de vérification et validation des résultats).
+> **Observatoire des données du Maroc** — conçu et développé par **El Houssaine Benadou**, avec l'assistance d'outils d'intelligence artificielle pour l'écriture du code, sous sa direction (choix des sources, règles de vérification et validation des résultats).
+>
+> Pour citer un chiffre : reprenez la source officielle indiquée sur sa fiche (HCP, ministères marocains, Banque mondiale, ONEE), avec son année — c'est elle qui fait foi.
 
 - Courriel : [houssainebenadou@gmail.com](mailto:houssainebenadou@gmail.com)
 - GitHub : [github.com/houssainebenadou-bit](https://github.com/houssainebenadou-bit)
+
+© 2026 El Houssaine Benadou — code sous licence MIT (voir [Licences](#licences)) ; les données restent la propriété de leurs producteurs respectifs.
