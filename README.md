@@ -36,6 +36,12 @@ Puis ouvrir <http://127.0.0.1:5173/> (détail des commandes : [Installation et l
 
 Les captures réelles de chaque vue (Accueil ordinateur et téléphone, Carte des 12 régions, Tableau de bord, Comparaison, Fiche d'indicateur) sont générées localement par la vérification navigateur, dans `docs/captures/` :
 
+| Vue | Capture |
+| --- | --- |
+| Accueil (ordinateur) | ![Accueil](docs/captures/accueil-desktop.png) |
+| Carte des 12 régions | ![Carte](docs/captures/carte-desktop.png) |
+| Tableau de bord | ![Tableau de bord](docs/captures/tableau-de-bord-desktop.png) |
+
 ```bash
 npm run dev          # dans un premier terminal
 npm run check:e2e    # génère les captures et vérifie l'interface dans un vrai navigateur
