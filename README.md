@@ -53,7 +53,7 @@ npm run check:e2e    # génère les captures et vérifie l'interface dans un vra
 
 ## Sources de données réellement utilisées
 
-Toutes les données proviennent de sources publiques officielles, avec URL et empreintes SHA-256 dans `data/raw/manifest.json`. **État actuel du dépôt :** les trois PDF HCP et le fichier Excel RGPH 2024 ne sont pas encore versionnés dans `data/raw/` (seuls le GeoJSON des régions et le cache Banque mondiale y figurent) ; ils restent téléchargeables depuis les liens officiels du tableau ci-dessous, et `scripts/verify_data.py` signale leur absence tant qu'ils n'ont pas été restaurés localement.
+Toutes les données proviennent de sources publiques officielles, avec URL et empreintes SHA-256 dans `data/raw/manifest.json`.
 
 | Source | Contenu exploité | Périmètre |
 | --- | --- | --- |
