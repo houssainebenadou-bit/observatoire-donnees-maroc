@@ -107,7 +107,7 @@ export default function App() {
           </div>
           <div className="footer-bottom footer-author">
             <span>
-              Conçu et développé par <strong>El Houssaine Benadou</strong>
+              © 2026 · Conçu et développé par <strong>El Houssaine Benadou</strong>
               {' · '}
               <a href="mailto:houssainebenadou@gmail.com">houssainebenadou@gmail.com</a>
               {' · '}
