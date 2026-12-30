@@ -4,14 +4,15 @@ import type { Indicator, Observation } from '../types'
 
 export function BrandMark({ size = 34 }: { size?: number }) {
   return (
-    <svg className="brand-mark" width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
-      <rect width="64" height="64" rx="14" fill="#0b2238" />
-      <g fill="none" stroke="#d4a45a" strokeWidth="2.4" strokeLinejoin="round">
-        <path d="M32 9 L39 25 L55 32 L39 39 L32 55 L25 39 L9 32 L25 25 Z" />
-        <path d="M32 20 L36 28 L44 32 L36 36 L32 44 L28 36 L20 32 L28 28 Z" />
-      </g>
-      <circle cx="32" cy="32" r="2.5" fill="#e8b96c" />
-    </svg>
+    <img
+      className="brand-mark"
+      src={`${import.meta.env.BASE_URL}logo.svg`}
+      width={size}
+      height={size}
+      alt=""
+      aria-hidden="true"
+      style={{ borderRadius: Math.round(size * 0.22) }}
+    />
   )
 }
 
